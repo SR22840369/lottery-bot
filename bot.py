@@ -27,7 +27,7 @@ async def main():
     app.add_handler(CommandHandler("help", help_cmd))
     app.add_handler(CommandHandler("share", share))
     print("Bot Started!")
-   awaitapp.run_polling()
+   await app.run_polling()
 
 if __name__ == "__main__":
    asyncio.run(main())

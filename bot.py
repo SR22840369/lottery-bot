@@ -2,7 +2,7 @@ import asyncio
 from telegram import Update
 from telegram.ext import Application, CommandHandler, ContextTypes
 
-TOKEN = "PASTE_YOUR_TOKEN_HERE"
+TOKEN = "9094713293:AAG4hlBFR9ZJphLAC4D-gsD9YVqyaS3FmZE"
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("Hi! Bot is Live!")
